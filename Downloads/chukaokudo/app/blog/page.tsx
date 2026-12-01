@@ -15,12 +15,8 @@ export default async function BlogIndex() {
         </h1>
 
         {posts.length === 0 ? (
-          <p className="text-inkSoft">
-            No posts yet. Add one from the{" "}
-            <Link href="/studio" className="text-sage underline">
-              dashboard
-            </Link>
-            .
+                   <p className="text-inkSoft">
+            New posts are on the way. Check back soon.
           </p>
         ) : (
           <div className="grid grid-cols-1 gap-7 md:grid-cols-2">
